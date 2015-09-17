@@ -1,2 +1,2 @@
-* ][1. Objetive|Objetive]]
+* [[1. Objetive|Objetive]]
 
