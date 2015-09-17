@@ -1,5 +1,3 @@
-Welcome to the Ultrasonic_Sensor_Library wiki!
+# **Ultrasonic Sensor Library Wiki**
 
-[Git][hola]
 
-[hola]:quetal
